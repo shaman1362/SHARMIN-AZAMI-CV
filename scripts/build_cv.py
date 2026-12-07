@@ -87,7 +87,8 @@ y=heading('EXPERIENCE',222,652,339)
 y=role('Architect','RIZVANOGLU Architecture Group / Jun 2023 – Dec 2026',[
  'Created and modified drawings in AutoCAD and Revit',
  'Compiled project documents and technical reports',
- 'Graphic renderings and models using Revit and 3ds Max'],y)
+ 'Graphic renderings and models using Revit and 3ds Max',
+ '3D modelling and photorealistic rendering'],y)
 y=role('Freelance Designer','Interior & Facade Design / Dec 2025 – Present',[
  'Architectural project development from concept to delivery',
  'Exterior facade design and implementation',
