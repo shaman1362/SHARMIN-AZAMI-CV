@@ -84,15 +84,15 @@ y=heading('INTERESTS',32,y-18,134)
 para('Architecture & travel<br/>Cinema & design trends',32,y,134,9.3,14)
 
 y=heading('EXPERIENCE',222,652,339)
+y=role('Architect','RIZVANOGLU Architecture Group / Jun 2023 – Dec 2026',[
+ 'Created and modified drawings in AutoCAD and Revit',
+ 'Compiled project documents and technical reports',
+ 'Graphic renderings and models using Revit and 3ds Max'],y)
 y=role('Freelance Designer','Interior & Facade Design / Dec 2025 – Present',[
  'Architectural project development from concept to delivery',
  'Exterior facade design and implementation',
  '3D modelling and photorealistic rendering',
  'Full project management, from concept to key handover'],y)
-y=role('Architect','RIZVANOGLU Architecture Group / Jun 2023 – Dec 2026',[
- 'Created and modified drawings in AutoCAD and Revit',
- 'Compiled project documents and technical reports',
- 'Graphic renderings and models using Revit and 3ds Max'],y)
 y=role('Freelance Designer','Interior & Facade Design / Feb – Dec 2019',[
  'AutoCAD and Revit drawing production',
  'Graphic renderings and models using 3ds Max',
