@@ -88,11 +88,11 @@ y=role('Mimar','RIZVANOGLU Architecture Group / Haz 2023 – Ara 2026',[
  'AutoCAD ve Revit ile mimari çizimlerin hazırlanması ve revizyonu',
  'Proje dokümanlarının ve teknik raporların hazırlanması',
  'Revit ve 3ds Max ile modelleme ve görselleştirme',
- '3B modelleme ve fotogerçekçi görselleştirme'],y)
+ '3D modelleme ve fotogerçekçi görselleştirme'],y)
 y=role('Serbest Tasarımcı','İç Mekân ve Cephe Tasarımı / Ara 2019 – Haz 2023',[
  'Konseptten teslim aşamasına kadar mimari proje geliştirme',
  'Dış cephe tasarımı ve uygulaması',
- '3B modelleme ve fotogerçekçi görselleştirme',
+ '3D modelleme ve fotogerçekçi görselleştirme',
  'Konseptten anahtar teslimine kadar tüm proje sürecinin yönetimi'],y)
 y=role('Serbest Tasarımcı','İç Mekân ve Cephe Tasarımı / Şub – Ara 2019',[
  'AutoCAD ve Revit ile çizim üretimi',
