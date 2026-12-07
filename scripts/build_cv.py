@@ -89,7 +89,7 @@ y=role('Freelance Designer','Interior & Facade Design / Dec 2025 – Present',[
  'Exterior facade design and implementation',
  '3D modelling and photorealistic rendering',
  'Full project management, from concept to key handover'],y)
-y=role('Architect','RIZVANOGLU Architecture Group / Jan 2020 – Apr 2024',[
+y=role('Architect','RIZVANOGLU Architecture Group / Jun 2023 – Dec 2026',[
  'Created and modified drawings in AutoCAD and Revit',
  'Compiled project documents and technical reports',
  'Graphic renderings and models using Revit and 3ds Max'],y)
@@ -118,7 +118,7 @@ c.showPage();c.save()
 doc=fitz.open(PDF);doc[0].get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(ROOT/'preview.png')
 assert len(doc)==1
 txt=doc[0].get_text()
-for target in ['RIZVANOGLU','Jan 2020','Apr 2024','Dec 2025','Soore University','D5']:assert target in txt,target
+for target in ['RIZVANOGLU','Jun 2023','Dec 2026','Dec 2025','Soore University','D5']:assert target in txt,target
 assert doc[0].get_text(clip=fitz.Rect(25,300,175,600)).splitlines().count('Revit')==1
 assert 'Ibkar' not in txt and 'Molecules' not in txt and 'of Iran' not in txt
 print(PDF)
